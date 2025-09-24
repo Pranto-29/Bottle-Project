@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Classic",
+    "capacityMl": 500,
+    "material": "Tritan",
+    "isInsulated": false,
+    "color": "Ocean Blue",
+    "priceUsd": 9.99,
+    "isDishwasherSafe": true,
+    "weightGrams": 120,
+    "durabilityYears": 3,
+    "canHold": "Cold & Room temperature only",
+    "img": "https://picsum.photos/200/300?random=1"
+  },
+  {
+    "id": 2,
+    "name": "ThermaKeep Stainless",
+    "capacityMl": 750,
+    "material": "Stainless Steel (18/8)",
+    "isInsulated": true,
+    "color": "Matte Black",
+    "priceUsd": 24.99,
+    "isDishwasherSafe": false,
+    "weightGrams": 380,
+    "durabilityYears": 7,
+    "canHold": "Hot & Cold",
+    "img": "https://picsum.photos/200/300?random=2"
+  },
+  {
+    "id": 3,
+    "name": "SipLight Fold",
+    "capacityMl": 600,
+    "material": "Silicone (collapsible) + PP lid",
+    "isInsulated": false,
+    "color": "Coral",
+    "priceUsd": 14.5,
+    "isDishwasherSafe": true,
+    "weightGrams": 95,
+    "durabilityYears": 2,
+    "canHold": "Cold & Room temperature only",
+    "img": "https://picsum.photos/200/300?random=3"
+  },
+  {
+    "id": 4,
+    "name": "EcoGlass Clear",
+    "capacityMl": 520,
+    "material": "Borosilicate Glass + Silicone Sleeve",
+    "isInsulated": false,
+    "color": "Clear",
+    "priceUsd": 18.0,
+    "isDishwasherSafe": true,
+    "weightGrams": 340,
+    "durabilityYears": 5,
+    "canHold": "Hot & Cold",
+    "img": "https://picsum.photos/200/300?random=4"
+  },
+  {
+    "id": 5,
+    "name": "TrailPro Vacuum",
+    "capacityMl": 1000,
+    "material": "Stainless Steel (double-wall)",
+    "isInsulated": true,
+    "color": "Forest Green",
+    "priceUsd": 29.99,
+    "isDishwasherSafe": false,
+    "weightGrams": 520,
+    "durabilityYears": 10,
+    "canHold": "Hot & Cold",
+    "img": "https://picsum.photos/200/300?random=5"
+  }
+]
